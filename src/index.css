@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  font-family: "Roboto", sans-serif;
+}
+.active-nav {
+  color: #15803d !important; /* Tailwind green-700 */
+  font-weight: 600;
+}
+
+html {
+  scroll-behavior: smooth;
+}
